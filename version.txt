@@ -1,1 +1,1 @@
-2.3.2|https://github.com/Jalisonline/JALis-Tool-Updates/releases/download/v2.3.2/JALisTool_v2.3.2.exe|29966dc29ca4ac989692912d4e8635b5063eac0ceaacab3343a00d77a53b8090
+2.3.2|https://github.com/Jalisonline/JALis-Tool-Updates/releases/download/v2.3.2/JALisTool_v2.3.2.exe|1801185493fbfe0a51f11ed9e8c7b772eb7a94de7bd5d180d30cb5a8e721df4a
